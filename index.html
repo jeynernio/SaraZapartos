@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SaraZapatos | Sneakers Premium</title>
+
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <h2>SaraZapatos</h2>
+  <nav>
+    <a onclick="scrollToSection('hero')">Inicio</a>
+    <a onclick="scrollToSection('beneficios')">Beneficios</a>
+    <a onclick="scrollToSection('productos')">Productos</a>
+    <a onclick="scrollToSection('resenas')">Reseñas</a>
+    <a onclick="scrollToSection('contacto')">Contacto</a>
+    <a onclick="openLogin()">Login</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+
+    <span class="tag">🔥 Envíos en todo Nicaragua</span>
+
+    <h1>Camina con estilo. Destaca en cada paso.</h1>
+
+    <p>
+      Sneakers modernos, cómodos y originales para quienes quieren verse bien todos los días.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="btn" onclick="scrollToSection('productos')">Ver colección</button>
+      <button class="btn outline" onclick="openWhatsApp()">Comprar por WhatsApp</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="section">
+
+  <h2>¿Por qué elegirnos?</h2>
+  <p class="subtitle">Descubre por qué somos la mejor opción para tu estilo y comodidad</p>
+
+  <div class="grid-3">
+
+    <div class="box">
+      <div class="icon">👟</div>
+      <h3>Calidad Premium</h3>
+      <p>
+        Utilizamos materiales de alta resistencia y acabados de primera calidad.
+        Nuestros productos están diseñados para durar, brindándote comodidad
+        y estilo en cada paso que das.
+      </p>
+      <span class="extra">✔ Durabilidad garantizada</span>
+    </div>
+
+    <div class="box">
+      <div class="icon">🚚</div>
+      <h3>Envíos rápidos</h3>
+      <p>
+        Realizamos entregas seguras y rápidas en todo Nicaragua.
+        Recibe tu pedido en tiempo récord con seguimiento incluido
+        para tu tranquilidad.
+      </p>
+      <span class="extra">✔ Entregas confiables</span>
+    </div>
+
+    <div class="box">
+      <div class="icon">💰</div>
+      <h3>Precios accesibles</h3>
+      <p>
+        Ofrecemos productos de estilo premium a precios competitivos.
+        Creemos que la calidad no debe ser costosa, por eso ajustamos
+        nuestros precios para ti.
+      </p>
+      <span class="extra">✔ Mejor relación calidad-precio</span>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="section">
+
+  <div class="grid-3">
+
+    <div class="box">
+      <div class="icon">👟</div>
+      <h3>Calidad Premium</h3>
+      <p>
+        Utilizamos materiales de alta resistencia y acabados de primera calidad.
+        Nuestros productos están diseñados para durar, brindándote comodidad
+        y estilo en cada paso que das.
+      </p>
+      <span class="extra">✔ Durabilidad garantizada</span>
+    </div>
+
+    <div class="box">
+      <div class="icon">🚚</div>
+      <h3>Envíos rápidos</h3>
+      <p>
+        Realizamos entregas seguras y rápidas en todo Nicaragua.
+        Recibe tu pedido en tiempo récord con seguimiento incluido
+        para tu tranquilidad.
+      </p>
+      <span class="extra">✔ Entregas confiables</span>
+    </div>
+
+    <div class="box">
+      <div class="icon">💰</div>
+      <h3>Precios accesibles</h3>
+      <p>
+        Ofrecemos productos de estilo premium a precios competitivos.
+        Creemos que la calidad no debe ser costosa, por eso ajustamos
+        nuestros precios para ti.
+      </p>
+      <span class="extra">✔ Mejor relación calidad-precio</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PRODUCTOS -->
+<section id="productos" class="section dark">
+
+  <h2>Zapatos Mas Vendidos🔥</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="Nike Free.jpg">
+      <h3>Nike Air Hombre</h3>
+      <p>C$ 4000</p>
+      <button class="btn" onclick="openWhatsApp()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="Nike Air Jordan 1.jpg">
+      <h3>Urban Max</h3>
+      <p>$68</p>
+      <button class="btn" onclick="openWhatsApp()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="Converse negro varon.jpg">
+      <h3>Runner Pro X</h3>
+      <p>$85</p>
+      <button class="btn" onclick="openWhatsApp()">Comprar</button>
+    </div>
+
+  </div>
+  
+
+
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="Addidas Zamba.jpg">
+      <h3>Addidas Zamba</h3>
+      <p>C$ 3600</p>
+      <button class="btn" onclick="openWhatsApp()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="Converse mujer blanco.jpg">
+      <h3>Converse Blancos Dama</h3>
+      <p>C$ 3200</p>
+      <button class="btn" onclick="openWhatsApp()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="Nike2.jpg">
+      <h3>Runner Pro X</h3>
+      <p>$85</p>
+      <button class="btn" onclick="openWhatsApp()">Comprar</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<!-- TESTIMONIOS -->
+<section id="resenas" class="section">
+
+  <h2>Clientes satisfechos ⭐</h2>
+
+  <!-- RESEÑAS EXISTENTES -->
+  <div class="testimonials-grid">
+
+    <div class="testimonial">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>“Los zapatos llegaron rápido y son muy cómodos. Excelente calidad.”</p>
+      <span>- Carlos M.</span>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>“Me encantaron, se ven exactamente como en las fotos.”</p>
+      <span>- Andrea L.</span>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>“Muy buena atención y envío rápido. Volveré a comprar.”</p>
+      <span>- José R.</span>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>“Calidad premium a buen precio, muy cómodos.”</p>
+      <span>- María G.</span>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>“Llegaron en perfecto estado y son más bonitos en persona.”</p>
+      <span>- Kevin P.</span>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>“Excelente servicio y muy buena calidad.”</p>
+      <span>- Daniela S.</span>
+    </div>
+
+  </div>
+
+  
+
+</section>
+
+<!-- FORMULARIO DE RESEÑA -->
+  <div class="review-form">
+
+    <h3>Deja tu reseña</h3>
+
+    <input type="text" id="nombreReseña" placeholder="Tu nombre">
+
+    <select id="estrellas">
+      <option value="5">⭐⭐⭐⭐⭐ - Excelente</option>
+      <option value="4">⭐⭐⭐⭐ - Muy bueno</option>
+      <option value="3">⭐⭐⭐ - Bueno</option>
+      <option value="2">⭐⭐ - Regular</option>
+      <option value="1">⭐ - Malo</option>
+    </select>
+
+    <textarea id="comentario" placeholder="Escribe tu opinión..."></textarea>
+
+    <button class="btn" onclick="enviarReseña()">Publicar reseña</button>
+
+  </div>
+
+
+<section id="contacto" class="contact-section">
+
+  <div class="contact-wrapper">
+
+    <!-- IZQUIERDA -->
+    <div class="contact-info">
+
+      <span class="tag">Conéctate con nosotros</span>
+
+      <h2>Estamos para ayudarte</h2>
+
+      <p>
+        Contáctanos para hacer tu pedido, resolver dudas o recibir atención rápida por WhatsApp.
+      </p>
+
+      <div class="info-item">📞 +505 89455281</div>
+      <div class="info-item">✉️ ventas@sarazapatos.com</div>
+      <div class="info-item">📍 Nicaragua</div>
+      <div class="info-item">⏰ Lun - Sáb: 8:00 - 6:00</div>
+
+    </div>
+
+    <!-- DERECHA (FORMULARIO) -->
+    <form class="contact-card" onsubmit="sendMessage(event)">
+
+      <input type="text" id="nombre" placeholder="Nombre completo" required>
+
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+
+      <input type="text" id="telefono" placeholder="Teléfono / WhatsApp">
+
+      <textarea id="mensaje" placeholder="Mensaje o comentario..." required></textarea>
+
+      <button class="btn">Enviar mensaje 🚀</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta">
+
+  <h2>¿Listo para mejorar tu estilo?</h2>
+  <p>Escríbenos ahora y recibe atención inmediata</p>
+
+  <button class="btn" onclick="openWhatsApp()">Hablar por WhatsApp</button>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 SaraZapatos - Todos los derechos reservados</p>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+
+  <div class="modal-overlay" onclick="closeLogin()"></div>
+
+  <div class="modal-box">
+
+    <span class="close" onclick="closeLogin()">✖</span>
+
+    <h2>Iniciar sesión</h2>
+    <p>Accede a tu cuenta</p>
+
+    <input id="user" type="text" placeholder="Usuario">
+
+    <input id="pass" type="password" placeholder="Contraseña">
+
+    <button class="btn" onclick="login()">Entrar</button>
+
+    <p id="msg"></p>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
